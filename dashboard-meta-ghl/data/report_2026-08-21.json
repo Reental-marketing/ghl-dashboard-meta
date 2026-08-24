@@ -1,0 +1,1406 @@
+{
+ "generated_at": "2026-08-24T09:27:14+00:00",
+ "data_as_of": "2026-08-21T11:22:01+00:00",
+ "window": {
+  "from": "2026-07-24T00:00:00+00:00",
+  "to": "2026-08-20T23:59:59+00:00",
+  "prev_from": "2026-06-26T00:00:00+00:00",
+  "prev_to": "2026-07-23T23:59:59+00:00",
+  "days": 28
+ },
+ "account": {
+  "name": "Reental Co",
+  "currency": "EUR"
+ },
+ "headline": {
+  "inversion_meta": {
+   "value": 11202.7,
+   "suppressed": false,
+   "kind": "money",
+   "label": "Inversión en Meta"
+  },
+  "leads_meta": {
+   "value": 160,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Leads de Meta"
+  },
+  "coste_por_lead_meta": {
+   "value": 70.016875,
+   "raw_value": 70.016875,
+   "numerator": 11202.7,
+   "denominator": 160,
+   "n": 160,
+   "min_n": 10,
+   "suppressed": false,
+   "kind": "cost",
+   "pop_num": "gasto_meta",
+   "pop_den": "leads_meta"
+  },
+  "citas_agendadas_meta": {
+   "value": 106,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Citas agendadas"
+  },
+  "citas_asistidas_meta": {
+   "value": 26,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Citas asistidas"
+  },
+  "coste_por_cita_agendada": {
+   "value": 105.68584905660379,
+   "raw_value": 105.68584905660379,
+   "numerator": 11202.7,
+   "denominator": 106,
+   "n": 106,
+   "min_n": 10,
+   "suppressed": false,
+   "kind": "cost",
+   "pop_num": "gasto_meta",
+   "pop_den": "citas_meta"
+  },
+  "capital_meta": {
+   "value": 58539.0,
+   "suppressed": false,
+   "kind": "money",
+   "label": "Capital captado vía Meta"
+  },
+  "leads_totales": {
+   "value": 342,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Leads totales"
+  },
+  "inversores_nuevos": {
+   "value": 19,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Inversores nuevos"
+  },
+  "capital_nuevo": {
+   "value": 207465.44,
+   "suppressed": false,
+   "kind": "money",
+   "label": "Capital de captación nueva"
+  },
+  "pct_meta_sobre_nuevo": {
+   "value": 0.28216265803114005,
+   "raw_value": 0.28216265803114005,
+   "numerator": 58539.0,
+   "denominator": 207465.44,
+   "n": 207465,
+   "min_n": 1,
+   "suppressed": false,
+   "kind": "ratio",
+   "pop_num": "capital_meta",
+   "pop_den": "capital_nuevo"
+  },
+  "capital_cartera": {
+   "value": 821156.27,
+   "suppressed": false,
+   "kind": "money",
+   "label": "Cartera preexistente trabajada"
+  },
+  "inversores_cartera": {
+   "value": 47,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Inversores de cartera"
+  }
+ },
+ "headline_prev": {
+  "inversion_meta": {
+   "value": 11122.19,
+   "suppressed": false,
+   "kind": "money",
+   "label": "Inversión en Meta"
+  },
+  "leads_meta": {
+   "value": 139,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Leads de Meta"
+  },
+  "coste_por_lead_meta": {
+   "value": 80.01575539568346,
+   "raw_value": 80.01575539568346,
+   "numerator": 11122.19,
+   "denominator": 139,
+   "n": 139,
+   "min_n": 10,
+   "suppressed": false,
+   "kind": "cost",
+   "pop_num": "gasto_meta",
+   "pop_den": "leads_meta"
+  },
+  "citas_agendadas_meta": {
+   "value": 27,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Citas agendadas"
+  },
+  "citas_asistidas_meta": {
+   "value": 1,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Citas asistidas"
+  },
+  "coste_por_cita_agendada": {
+   "value": 411.93296296296296,
+   "raw_value": 411.93296296296296,
+   "numerator": 11122.19,
+   "denominator": 27,
+   "n": 27,
+   "min_n": 10,
+   "suppressed": false,
+   "kind": "cost",
+   "pop_num": "gasto_meta",
+   "pop_den": "citas_meta"
+  },
+  "capital_meta": {
+   "value": 6126.86,
+   "suppressed": false,
+   "kind": "money",
+   "label": "Capital captado vía Meta"
+  },
+  "leads_totales": {
+   "value": 264,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Leads totales"
+  },
+  "inversores_nuevos": {
+   "value": 7,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Inversores nuevos"
+  },
+  "capital_nuevo": {
+   "value": 40601.09,
+   "suppressed": false,
+   "kind": "money",
+   "label": "Capital de captación nueva"
+  },
+  "pct_meta_sobre_nuevo": {
+   "value": 0.15090383041440514,
+   "raw_value": 0.15090383041440514,
+   "numerator": 6126.86,
+   "denominator": 40601.09,
+   "n": 40601,
+   "min_n": 1,
+   "suppressed": false,
+   "kind": "ratio",
+   "pop_num": "capital_meta",
+   "pop_den": "capital_nuevo"
+  },
+  "capital_cartera": {
+   "value": 1002537.5,
+   "suppressed": false,
+   "kind": "money",
+   "label": "Cartera preexistente trabajada"
+  },
+  "inversores_cartera": {
+   "value": 35,
+   "suppressed": false,
+   "kind": "count",
+   "label": "Inversores de cartera"
+  }
+ },
+ "deltas": {
+  "inversion_meta": {
+   "pct": 0.007238682309868849,
+   "abs": 80.51000000000022,
+   "prev": 11122.19
+  },
+  "leads_meta": {
+   "pct": 0.1510791366906475,
+   "abs": 21,
+   "prev": 139
+  },
+  "coste_por_lead_meta": {
+   "pct": -0.12496139474330151,
+   "abs": -9.998880395683457,
+   "prev": 80.01575539568346
+  },
+  "citas_agendadas_meta": {
+   "pct": 2.925925925925926,
+   "abs": 79,
+   "prev": 27
+  },
+  "citas_asistidas_meta": null,
+  "coste_por_cita_agendada": {
+   "pct": -0.7434392035625805,
+   "abs": -306.2471139063592,
+   "prev": 411.93296296296296
+  },
+  "capital_meta": {
+   "pct": 8.554486311095733,
+   "abs": 52412.14,
+   "prev": 6126.86
+  },
+  "leads_totales": {
+   "pct": 0.29545454545454547,
+   "abs": 78,
+   "prev": 264
+  },
+  "inversores_nuevos": {
+   "pct": 1.7142857142857142,
+   "abs": 12,
+   "prev": 7
+  },
+  "capital_nuevo": {
+   "pct": 4.109849021294749,
+   "abs": 166864.35,
+   "prev": 40601.09
+  },
+  "pct_meta_sobre_nuevo": {
+   "pct": 0.8698177326332802,
+   "abs": 0.1312588276167349,
+   "prev": 0.15090383041440514
+  },
+  "capital_cartera": {
+   "pct": -0.18092214006957344,
+   "abs": -181381.22999999998,
+   "prev": 1002537.5
+  },
+  "inversores_cartera": {
+   "pct": 0.34285714285714286,
+   "abs": 12,
+   "prev": 35
+  }
+ },
+ "capital_por_euro": {
+  "value": 5.2254367250752045,
+  "raw_value": 5.2254367250752045,
+  "numerator": 58539.0,
+  "denominator": 11202.7,
+  "n": 11202,
+  "min_n": 1,
+  "suppressed": false,
+  "kind": "per_euro",
+  "pop_num": "capital_meta",
+  "pop_den": "gasto_meta"
+ },
+ "funnel": {
+  "steps": [
+   {
+    "key": "leads",
+    "label": "Leads de Meta",
+    "n": 160
+   },
+   {
+    "key": "agendaron",
+    "label": "Agendaron reunión",
+    "n": 84
+   },
+   {
+    "key": "asistieron",
+    "label": "Asistieron",
+    "n": 20
+   },
+   {
+    "key": "invirtieron",
+    "label": "Invirtieron",
+    "n": 4
+   }
+  ],
+  "tasa_lead_cita": {
+   "value": 0.525,
+   "raw_value": 0.525,
+   "numerator": 84,
+   "denominator": 160,
+   "n": 160,
+   "min_n": 10,
+   "suppressed": false,
+   "kind": "ratio",
+   "pop_num": "leads_meta_con_cita",
+   "pop_den": "leads_meta"
+  },
+  "tasa_asistencia": {
+   "value": 0.52,
+   "raw_value": 0.52,
+   "numerator": 26,
+   "denominator": 50,
+   "n": 50,
+   "min_n": 10,
+   "suppressed": false,
+   "kind": "ratio",
+   "pop_num": "citas_asistidas_meta",
+   "pop_den": "citas_resueltas_meta"
+  },
+  "tasa_cita_inversion": {
+   "value": 0.2,
+   "raw_value": 0.2,
+   "numerator": 4,
+   "denominator": 20,
+   "n": 20,
+   "min_n": 10,
+   "suppressed": false,
+   "kind": "ratio",
+   "pop_num": "asistieron_e_invirtieron",
+   "pop_den": "leads_meta_que_asistieron"
+  }
+ },
+ "adsets": {
+  "rows": [
+   {
+    "adset_id": "120250550073790096",
+    "adset_name": "Wealth_25_ES_ABO_Youth - Programar",
+    "campaign_name": "Wealth - ABO",
+    "spend": 3319.72,
+    "leads": 42,
+    "citas": 43,
+    "asistidas": 6,
+    "inversores": 1,
+    "capital": 13300.0,
+    "coste_lead": {
+     "value": 79.04095238095238,
+     "raw_value": 79.04095238095238,
+     "numerator": 3319.72,
+     "denominator": 42,
+     "n": 42,
+     "min_n": 10,
+     "suppressed": false,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "leads_adset"
+    },
+    "coste_cita": {
+     "value": 77.20279069767442,
+     "raw_value": 77.20279069767442,
+     "numerator": 3319.72,
+     "denominator": 43,
+     "n": 43,
+     "min_n": 10,
+     "suppressed": false,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "citas_adset"
+    },
+    "deepest": "citas"
+   },
+   {
+    "adset_id": "120250498548810096",
+    "adset_name": "Wealth_25_ES_ABO_landing personal - Programar",
+    "campaign_name": "Wealth - ABO",
+    "spend": 2539.81,
+    "leads": 27,
+    "citas": 25,
+    "asistidas": 8,
+    "inversores": 1,
+    "capital": 6191.0,
+    "coste_lead": {
+     "value": 94.06703703703704,
+     "raw_value": 94.06703703703704,
+     "numerator": 2539.81,
+     "denominator": 27,
+     "n": 27,
+     "min_n": 10,
+     "suppressed": false,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "leads_adset"
+    },
+    "coste_cita": {
+     "value": 101.5924,
+     "raw_value": 101.5924,
+     "numerator": 2539.81,
+     "denominator": 25,
+     "n": 25,
+     "min_n": 10,
+     "suppressed": false,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "citas_adset"
+    },
+    "deepest": "citas"
+   },
+   {
+    "adset_id": "120251139814320096",
+    "adset_name": "Wealth_26_CBO_FN",
+    "campaign_name": "Wealth_CBO_26",
+    "spend": 1322.49,
+    "leads": 10,
+    "citas": 1,
+    "asistidas": 0,
+    "inversores": 0,
+    "capital": 0.0,
+    "coste_lead": {
+     "value": 132.249,
+     "raw_value": 132.249,
+     "numerator": 1322.49,
+     "denominator": 10,
+     "n": 10,
+     "min_n": 10,
+     "suppressed": false,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "leads_adset"
+    },
+    "coste_cita": {
+     "value": null,
+     "raw_value": 1322.49,
+     "numerator": 1322.49,
+     "denominator": 1,
+     "n": 1,
+     "min_n": 10,
+     "suppressed": true,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "citas_adset"
+    },
+    "deepest": "leads"
+   },
+   {
+    "adset_id": "120250860469640096",
+    "adset_name": "Wealth_25_ABO_ES_Señority - Programar - GHL",
+    "campaign_name": "Wealth - ABO",
+    "spend": 1204.96,
+    "leads": 11,
+    "citas": 11,
+    "asistidas": 7,
+    "inversores": 2,
+    "capital": 13600.0,
+    "coste_lead": {
+     "value": 109.54181818181819,
+     "raw_value": 109.54181818181819,
+     "numerator": 1204.96,
+     "denominator": 11,
+     "n": 11,
+     "min_n": 10,
+     "suppressed": false,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "leads_adset"
+    },
+    "coste_cita": {
+     "value": 109.54181818181819,
+     "raw_value": 109.54181818181819,
+     "numerator": 1204.96,
+     "denominator": 11,
+     "n": 11,
+     "min_n": 10,
+     "suppressed": false,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "citas_adset"
+    },
+    "deepest": "citas"
+   },
+   {
+    "adset_id": "120250913542950096",
+    "adset_name": "CAR-1-2 | ARG | MXN | ES | Reels",
+    "campaign_name": "Lanz_CBO_Inter",
+    "spend": 624.31,
+    "leads": 12,
+    "citas": 2,
+    "asistidas": 0,
+    "inversores": 0,
+    "capital": 0.0,
+    "coste_lead": {
+     "value": 52.02583333333333,
+     "raw_value": 52.02583333333333,
+     "numerator": 624.31,
+     "denominator": 12,
+     "n": 12,
+     "min_n": 10,
+     "suppressed": false,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "leads_adset"
+    },
+    "coste_cita": {
+     "value": null,
+     "raw_value": 312.155,
+     "numerator": 624.31,
+     "denominator": 2,
+     "n": 2,
+     "min_n": 10,
+     "suppressed": true,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "citas_adset"
+    },
+    "deepest": "leads"
+   },
+   {
+    "adset_id": "120251201507660096",
+    "adset_name": "Webinar_ES_A+ | Septiembre | ESP",
+    "campaign_name": "Webinaar_Es",
+    "spend": 170.89,
+    "leads": 10,
+    "citas": 0,
+    "asistidas": 0,
+    "inversores": 0,
+    "capital": 0.0,
+    "coste_lead": {
+     "value": 17.089,
+     "raw_value": 17.089,
+     "numerator": 170.89,
+     "denominator": 10,
+     "n": 10,
+     "min_n": 10,
+     "suppressed": false,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "leads_adset"
+    },
+    "coste_cita": {
+     "value": null,
+     "raw_value": null,
+     "numerator": 170.89,
+     "denominator": 0,
+     "n": 0,
+     "min_n": 10,
+     "suppressed": true,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "citas_adset"
+    },
+    "deepest": "leads"
+   },
+   {
+    "adset_id": "120251202158040096",
+    "adset_name": "Webinar_ES_A+ | Septiembre | ARG - MXN",
+    "campaign_name": "Webinaar_Es",
+    "spend": 85.04,
+    "leads": 18,
+    "citas": 0,
+    "asistidas": 0,
+    "inversores": 0,
+    "capital": 0.0,
+    "coste_lead": {
+     "value": 4.724444444444445,
+     "raw_value": 4.724444444444445,
+     "numerator": 85.04,
+     "denominator": 18,
+     "n": 18,
+     "min_n": 10,
+     "suppressed": false,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "leads_adset"
+    },
+    "coste_cita": {
+     "value": null,
+     "raw_value": null,
+     "numerator": 85.04,
+     "denominator": 0,
+     "n": 0,
+     "min_n": 10,
+     "suppressed": true,
+     "kind": "cost",
+     "pop_num": "gasto_adset",
+     "pop_den": "citas_adset"
+    },
+    "deepest": "leads"
+   }
+  ],
+  "sin_muestra": {
+   "n_adsets": 8,
+   "spend": 1935.48,
+   "rows": [
+    {
+     "adset_id": "120244451503750096",
+     "adset_name": "Wealth_25_ABO_ES_Señority",
+     "campaign_name": "Wealth - ABO",
+     "spend": 1357.02,
+     "leads": 3,
+     "citas": 5,
+     "asistidas": 1,
+     "inversores": 0,
+     "capital": 0.0,
+     "coste_lead": {
+      "value": null,
+      "raw_value": 452.34,
+      "numerator": 1357.02,
+      "denominator": 3,
+      "n": 3,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "leads_adset"
+     },
+     "coste_cita": {
+      "value": null,
+      "raw_value": 271.404,
+      "numerator": 1357.02,
+      "denominator": 5,
+      "n": 5,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "citas_adset"
+     },
+     "deepest": null
+    },
+    {
+     "adset_id": "120246539672410096",
+     "adset_name": "Scola | Broad | A+ - Completar Registro",
+     "campaign_name": "Argentina_ABO_registro",
+     "spend": 205.97,
+     "leads": 0,
+     "citas": 0,
+     "asistidas": 0,
+     "inversores": 0,
+     "capital": 0.0,
+     "coste_lead": {
+      "value": null,
+      "raw_value": null,
+      "numerator": 205.97,
+      "denominator": 0,
+      "n": 0,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "leads_adset"
+     },
+     "coste_cita": {
+      "value": null,
+      "raw_value": null,
+      "numerator": 205.97,
+      "denominator": 0,
+      "n": 0,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "citas_adset"
+     },
+     "deepest": null
+    },
+    {
+     "adset_id": "120250443469590096",
+     "adset_name": "Webinar_ES_A+ | Julio",
+     "campaign_name": "Webinaar_Es",
+     "spend": 189.8,
+     "leads": 6,
+     "citas": 1,
+     "asistidas": 0,
+     "inversores": 1,
+     "capital": 10000.0,
+     "coste_lead": {
+      "value": null,
+      "raw_value": 31.633333333333336,
+      "numerator": 189.8,
+      "denominator": 6,
+      "n": 6,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "leads_adset"
+     },
+     "coste_cita": {
+      "value": null,
+      "raw_value": 189.8,
+      "numerator": 189.8,
+      "denominator": 1,
+      "n": 1,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "citas_adset"
+     },
+     "deepest": null
+    },
+    {
+     "adset_id": "120250859437430096",
+     "adset_name": "BORAD | LANDING | MXN",
+     "campaign_name": "Wealth - ABO",
+     "spend": 150.77,
+     "leads": 6,
+     "citas": 7,
+     "asistidas": 1,
+     "inversores": 0,
+     "capital": 0.0,
+     "coste_lead": {
+      "value": null,
+      "raw_value": 25.128333333333334,
+      "numerator": 150.77,
+      "denominator": 6,
+      "n": 6,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "leads_adset"
+     },
+     "coste_cita": {
+      "value": null,
+      "raw_value": 21.53857142857143,
+      "numerator": 150.77,
+      "denominator": 7,
+      "n": 7,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "citas_adset"
+     },
+     "deepest": null
+    },
+    {
+     "adset_id": "120246986136210096",
+     "adset_name": "North Carolina  1_ES | AG | MXN",
+     "campaign_name": "Registros_ABO_ES",
+     "spend": 20.17,
+     "leads": 1,
+     "citas": 0,
+     "asistidas": 0,
+     "inversores": 2,
+     "capital": 8548.0,
+     "coste_lead": {
+      "value": null,
+      "raw_value": 20.17,
+      "numerator": 20.17,
+      "denominator": 1,
+      "n": 1,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "leads_adset"
+     },
+     "coste_cita": {
+      "value": null,
+      "raw_value": null,
+      "numerator": 20.17,
+      "denominator": 0,
+      "n": 0,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "citas_adset"
+     },
+     "deepest": null
+    },
+    {
+     "adset_id": "120251238362740096",
+     "adset_name": "AMA_Pirineos",
+     "campaign_name": "Webinaar_Es",
+     "spend": 9.28,
+     "leads": 1,
+     "citas": 0,
+     "asistidas": 0,
+     "inversores": 0,
+     "capital": 0.0,
+     "coste_lead": {
+      "value": null,
+      "raw_value": 9.28,
+      "numerator": 9.28,
+      "denominator": 1,
+      "n": 1,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "leads_adset"
+     },
+     "coste_cita": {
+      "value": null,
+      "raw_value": null,
+      "numerator": 9.28,
+      "denominator": 0,
+      "n": 0,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "citas_adset"
+     },
+     "deepest": null
+    },
+    {
+     "adset_id": "120251262112340096",
+     "adset_name": "PIR-1 | ARG | MXN | ES | Reels",
+     "campaign_name": "Lanz_CBO_Inter",
+     "spend": 2.47,
+     "leads": 0,
+     "citas": 0,
+     "asistidas": 0,
+     "inversores": 0,
+     "capital": 0.0,
+     "coste_lead": {
+      "value": null,
+      "raw_value": null,
+      "numerator": 2.47,
+      "denominator": 0,
+      "n": 0,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "leads_adset"
+     },
+     "coste_cita": {
+      "value": null,
+      "raw_value": null,
+      "numerator": 2.47,
+      "denominator": 0,
+      "n": 0,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "citas_adset"
+     },
+     "deepest": null
+    },
+    {
+     "adset_id": "120244451503690096",
+     "adset_name": "Wealth_25_ES_ABO_Youth",
+     "campaign_name": "Wealth - ABO",
+     "spend": 0.0,
+     "leads": 0,
+     "citas": 0,
+     "asistidas": 0,
+     "inversores": 0,
+     "capital": 0.0,
+     "coste_lead": {
+      "value": null,
+      "raw_value": null,
+      "numerator": 0.0,
+      "denominator": 0,
+      "n": 0,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "leads_adset"
+     },
+     "coste_cita": {
+      "value": null,
+      "raw_value": null,
+      "numerator": 0.0,
+      "denominator": 0,
+      "n": 0,
+      "min_n": 10,
+      "suppressed": true,
+      "kind": "cost",
+      "pop_num": "gasto_adset",
+      "pop_den": "citas_adset"
+     },
+     "deepest": null
+    }
+   ]
+  }
+ },
+ "pipeline": {
+  "stages": [
+   {
+    "stage": "Reactivación",
+    "n": 1392,
+    "capital_potencial": 0.0,
+    "dias_mediana": 55,
+    "estancados": 1392,
+    "capital_estancado": 0.0,
+    "pct_estancado": 1.0,
+    "de_meta": 3
+   },
+   {
+    "stage": "New Lead",
+    "n": 2677,
+    "capital_potencial": 1016100.0,
+    "dias_mediana": 27,
+    "estancados": 1081,
+    "capital_estancado": 250000.0,
+    "pct_estancado": 0.403810235338065,
+    "de_meta": 214
+   },
+   {
+    "stage": "Lead Contactado",
+    "n": 365,
+    "capital_potencial": 458400.0,
+    "dias_mediana": 26,
+    "estancados": 139,
+    "capital_estancado": 250000.0,
+    "pct_estancado": 0.38082191780821917,
+    "de_meta": 87
+   },
+   {
+    "stage": "Cita Agendada",
+    "n": 128,
+    "capital_potencial": 857361.0,
+    "dias_mediana": 23,
+    "estancados": 49,
+    "capital_estancado": 550000.0,
+    "pct_estancado": 0.3828125,
+    "de_meta": 56
+   },
+   {
+    "stage": "Seguimiento",
+    "n": 430,
+    "capital_potencial": 1015305.0,
+    "dias_mediana": 47,
+    "estancados": 321,
+    "capital_estancado": 748963.0,
+    "pct_estancado": 0.7465116279069768,
+    "de_meta": 87
+   },
+   {
+    "stage": "Inversión Inmo",
+    "n": 11,
+    "capital_potencial": 65117.0,
+    "dias_mediana": 38,
+    "estancados": 6,
+    "capital_estancado": 14117.0,
+    "pct_estancado": 0.5454545454545454,
+    "de_meta": 0
+   },
+   {
+    "stage": "SuperReentel",
+    "n": 11,
+    "capital_potencial": 20498.0,
+    "dias_mediana": 101,
+    "estancados": 11,
+    "capital_estancado": 20498.0,
+    "pct_estancado": 1.0,
+    "de_meta": 1
+   },
+   {
+    "stage": "Upgrade",
+    "n": 2,
+    "capital_potencial": 0.0,
+    "dias_mediana": 33,
+    "estancados": 2,
+    "capital_estancado": 0.0,
+    "pct_estancado": 1.0,
+    "de_meta": 0
+   },
+   {
+    "stage": "Nevera",
+    "n": 203,
+    "capital_potencial": 63600.0,
+    "dias_mediana": 32,
+    "estancados": 107,
+    "capital_estancado": 0.0,
+    "pct_estancado": 0.5270935960591133,
+    "de_meta": 15
+   }
+  ],
+  "total_abiertas": 5219,
+  "capital_potencial": 3496381.0,
+  "estancadas": 3108,
+  "capital_estancado": 1833578.0,
+  "pct_estancado": {
+   "value": 0.5955163824487449,
+   "raw_value": 0.5955163824487449,
+   "numerator": 3108,
+   "denominator": 5219,
+   "n": 5219,
+   "min_n": 1,
+   "suppressed": false,
+   "kind": "ratio",
+   "pop_num": "oportunidades_estancadas",
+   "pop_den": "oportunidades_abiertas"
+  },
+  "stuck_days": 30
+ },
+ "gestores": [
+  {
+   "gestor": "Emilio Roldan",
+   "citas": 62,
+   "personas": 58,
+   "asistieron": 17,
+   "noshow": 14,
+   "cerraron": 2,
+   "capital": 16190.0,
+   "tasa_asistencia": {
+    "value": 0.5483870967741935,
+    "raw_value": 0.5483870967741935,
+    "numerator": 17,
+    "denominator": 31,
+    "n": 31,
+    "min_n": 10,
+    "suppressed": false,
+    "kind": "ratio",
+    "pop_num": "asistieron",
+    "pop_den": "citas_resueltas"
+   },
+   "tasa_cierre": {
+    "value": 0.11764705882352941,
+    "raw_value": 0.11764705882352941,
+    "numerator": 2,
+    "denominator": 17,
+    "n": 17,
+    "min_n": 10,
+    "suppressed": false,
+    "kind": "ratio",
+    "pop_num": "cerraron",
+    "pop_den": "asistieron"
+   }
+  },
+  {
+   "gestor": "Jesus Gonzalez",
+   "citas": 49,
+   "personas": 40,
+   "asistieron": 13,
+   "noshow": 9,
+   "cerraron": 3,
+   "capital": 60600.0,
+   "tasa_asistencia": {
+    "value": 0.5909090909090909,
+    "raw_value": 0.5909090909090909,
+    "numerator": 13,
+    "denominator": 22,
+    "n": 22,
+    "min_n": 10,
+    "suppressed": false,
+    "kind": "ratio",
+    "pop_num": "asistieron",
+    "pop_den": "citas_resueltas"
+   },
+   "tasa_cierre": {
+    "value": 0.23076923076923078,
+    "raw_value": 0.23076923076923078,
+    "numerator": 3,
+    "denominator": 13,
+    "n": 13,
+    "min_n": 10,
+    "suppressed": false,
+    "kind": "ratio",
+    "pop_num": "cerraron",
+    "pop_den": "asistieron"
+   }
+  },
+  {
+   "gestor": "Ainhoa Rivero",
+   "citas": 37,
+   "personas": 29,
+   "asistieron": 2,
+   "noshow": 4,
+   "cerraron": 0,
+   "capital": 0.0,
+   "tasa_asistencia": {
+    "value": null,
+    "raw_value": 0.3333333333333333,
+    "numerator": 2,
+    "denominator": 6,
+    "n": 6,
+    "min_n": 10,
+    "suppressed": true,
+    "kind": "ratio",
+    "pop_num": "asistieron",
+    "pop_den": "citas_resueltas"
+   },
+   "tasa_cierre": {
+    "value": null,
+    "raw_value": 0.0,
+    "numerator": 0,
+    "denominator": 2,
+    "n": 2,
+    "min_n": 10,
+    "suppressed": true,
+    "kind": "ratio",
+    "pop_num": "cerraron",
+    "pop_den": "asistieron"
+   }
+  },
+  {
+   "gestor": "Carlos Pascual",
+   "citas": 22,
+   "personas": 21,
+   "asistieron": 5,
+   "noshow": 1,
+   "cerraron": 1,
+   "capital": 6547.0,
+   "tasa_asistencia": {
+    "value": null,
+    "raw_value": 0.8333333333333334,
+    "numerator": 5,
+    "denominator": 6,
+    "n": 6,
+    "min_n": 10,
+    "suppressed": true,
+    "kind": "ratio",
+    "pop_num": "asistieron",
+    "pop_den": "citas_resueltas"
+   },
+   "tasa_cierre": {
+    "value": null,
+    "raw_value": 0.2,
+    "numerator": 1,
+    "denominator": 5,
+    "n": 5,
+    "min_n": 10,
+    "suppressed": true,
+    "kind": "ratio",
+    "pop_num": "cerraron",
+    "pop_den": "asistieron"
+   }
+  },
+  {
+   "gestor": "Pablo Mas",
+   "citas": 20,
+   "personas": 20,
+   "asistieron": 2,
+   "noshow": 0,
+   "cerraron": 0,
+   "capital": 0.0,
+   "tasa_asistencia": {
+    "value": null,
+    "raw_value": 1.0,
+    "numerator": 2,
+    "denominator": 2,
+    "n": 2,
+    "min_n": 10,
+    "suppressed": true,
+    "kind": "ratio",
+    "pop_num": "asistieron",
+    "pop_den": "citas_resueltas"
+   },
+   "tasa_cierre": {
+    "value": null,
+    "raw_value": 0.0,
+    "numerator": 0,
+    "denominator": 2,
+    "n": 2,
+    "min_n": 10,
+    "suppressed": true,
+    "kind": "ratio",
+    "pop_num": "cerraron",
+    "pop_den": "asistieron"
+   }
+  },
+  {
+   "gestor": "Rodrigo Gómez",
+   "citas": 14,
+   "personas": 13,
+   "asistieron": 1,
+   "noshow": 3,
+   "cerraron": 0,
+   "capital": 0.0,
+   "tasa_asistencia": {
+    "value": null,
+    "raw_value": 0.25,
+    "numerator": 1,
+    "denominator": 4,
+    "n": 4,
+    "min_n": 10,
+    "suppressed": true,
+    "kind": "ratio",
+    "pop_num": "asistieron",
+    "pop_den": "citas_resueltas"
+   },
+   "tasa_cierre": {
+    "value": null,
+    "raw_value": 0.0,
+    "numerator": 0,
+    "denominator": 1,
+    "n": 1,
+    "min_n": 10,
+    "suppressed": true,
+    "kind": "ratio",
+    "pop_num": "cerraron",
+    "pop_den": "asistieron"
+   }
+  },
+  {
+   "gestor": "Javier Gispert",
+   "citas": 1,
+   "personas": 1,
+   "asistieron": 1,
+   "noshow": 0,
+   "cerraron": 0,
+   "capital": 0.0,
+   "tasa_asistencia": {
+    "value": null,
+    "raw_value": 1.0,
+    "numerator": 1,
+    "denominator": 1,
+    "n": 1,
+    "min_n": 10,
+    "suppressed": true,
+    "kind": "ratio",
+    "pop_num": "asistieron",
+    "pop_den": "citas_resueltas"
+   },
+   "tasa_cierre": {
+    "value": null,
+    "raw_value": 0.0,
+    "numerator": 0,
+    "denominator": 1,
+    "n": 1,
+    "min_n": 10,
+    "suppressed": true,
+    "kind": "ratio",
+    "pop_num": "cerraron",
+    "pop_den": "asistieron"
+   }
+  }
+ ],
+ "quality": {
+  "salud_tracking": {
+   "value": 0.9338624338624338,
+   "raw_value": 0.9338624338624338,
+   "numerator": 353,
+   "denominator": 378,
+   "n": 378,
+   "min_n": 10,
+   "suppressed": false,
+   "kind": "ratio",
+   "pop_num": "formularios_con_origen",
+   "pop_den": "formularios"
+  },
+  "cobertura_pixel": {
+   "value": 0.7170731707317073,
+   "raw_value": 0.7170731707317073,
+   "numerator": 147,
+   "denominator": 205,
+   "n": 205,
+   "min_n": 10,
+   "suppressed": false,
+   "kind": "ratio",
+   "pop_num": "citas_con_pixel",
+   "pop_den": "citas"
+  },
+  "citas_sin_marcar": {
+   "value": 0.5707317073170731,
+   "raw_value": 0.5707317073170731,
+   "numerator": 117,
+   "denominator": 205,
+   "n": 205,
+   "min_n": 10,
+   "suppressed": false,
+   "kind": "ratio",
+   "pop_num": "citas_sin_resolver",
+   "pop_den": "citas_pasadas"
+  },
+  "citas_manuales": 18,
+  "schedule_meta": 196.0,
+  "citas_ghl": 205,
+  "alerts": [
+   {
+    "severity": "alta",
+    "title": "2 calendarios sin píxel de Meta",
+    "detail": "58 de 205 citas del periodo son invisibles para Meta: Emilio Roldan, Javier Gispert. Añadir el píxel a esos calendarios mejora la optimización de las campañas."
+   },
+   {
+    "severity": "alta",
+    "title": "57% de las citas pasadas sin marcar resultado",
+    "detail": "117 de 205 citas ya celebradas siguen en Confirmed. Sin ese marcado no se puede saber quién asistió y la tasa de asistencia se calcula solo sobre las marcadas."
+   },
+   {
+    "severity": "media",
+    "title": "2 leads con macros de Meta sin sustituir en la URL",
+    "detail": "Meta no reemplazó {{campaign.name}} / {{adset.name}} / {{site_source_name}} en la URL de destino, así que llegaron literales. Se cuentan como leads de Meta, pero no se pueden imputar a ningún adset concreto: su gasto queda sin rendimiento asignado en la tabla de adsets."
+   },
+   {
+    "severity": "media",
+    "title": "3 campañas sin evento de lead configurado",
+    "detail": "Meta no reporta ningún action_type de lead para: Argentina_ABO_registro, Registros_ABO_ES, Wealth - ABO. Su coste por lead no se puede contrastar contra Ads Manager."
+   }
+  ]
+ },
+ "trend": [
+  {
+   "label": "29/05",
+   "spend": 1458.24,
+   "leads": 21,
+   "coste_lead": 69.44,
+   "citas": 0,
+   "asistidas": 0
+  },
+  {
+   "label": "05/06",
+   "spend": 1536.23,
+   "leads": 16,
+   "coste_lead": 96.01,
+   "citas": 0,
+   "asistidas": 0
+  },
+  {
+   "label": "12/06",
+   "spend": 1369.86,
+   "leads": 18,
+   "coste_lead": 76.1,
+   "citas": 0,
+   "asistidas": 0
+  },
+  {
+   "label": "19/06",
+   "spend": 2266.6,
+   "leads": 34,
+   "coste_lead": 66.66,
+   "citas": 0,
+   "asistidas": 0
+  },
+  {
+   "label": "26/06",
+   "spend": 3032.46,
+   "leads": 25,
+   "coste_lead": 121.3,
+   "citas": 0,
+   "asistidas": 0
+  },
+  {
+   "label": "03/07",
+   "spend": 2105.85,
+   "leads": 31,
+   "coste_lead": 67.93,
+   "citas": 0,
+   "asistidas": 0
+  },
+  {
+   "label": "10/07",
+   "spend": 1900.81,
+   "leads": 23,
+   "coste_lead": 82.64,
+   "citas": 4,
+   "asistidas": 0
+  },
+  {
+   "label": "17/07",
+   "spend": 2575.28,
+   "leads": 40,
+   "coste_lead": 64.38,
+   "citas": 22,
+   "asistidas": 1
+  },
+  {
+   "label": "24/07",
+   "spend": 2277.09,
+   "leads": 30,
+   "coste_lead": 75.9,
+   "citas": 25,
+   "asistidas": 7
+  },
+  {
+   "label": "31/07",
+   "spend": 2388.01,
+   "leads": 29,
+   "coste_lead": 82.35,
+   "citas": 28,
+   "asistidas": 0
+  },
+  {
+   "label": "07/08",
+   "spend": 2509.57,
+   "leads": 21,
+   "coste_lead": 119.5,
+   "citas": 21,
+   "asistidas": 9
+  },
+  {
+   "label": "14/08",
+   "spend": 2576.24,
+   "leads": 62,
+   "coste_lead": 41.55,
+   "citas": 17,
+   "asistidas": 6
+  }
+ ],
+ "totales": {
+  "personas": 7413,
+  "opportunities": 6735,
+  "citas": 260
+ }
+}
